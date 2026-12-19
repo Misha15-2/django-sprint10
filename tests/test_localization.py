@@ -32,7 +32,6 @@ def test_blog_in_rus():
     ids=['Category', 'Location', 'Post'],
 )
 def test_models_translated(n_model, n_verbose, n_verbose_plural):
-def test_models_translated(n_model, n_verbose, n_verbose_plural):
     models = apps.get_models()
     found_model = [
         model for model in models
